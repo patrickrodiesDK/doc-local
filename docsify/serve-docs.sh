@@ -7,7 +7,7 @@ source "${SCRIPT_DIR}/modules/docsify-install.sh"
 # Constants and variables
 PID_FILE="/tmp/docsify.pid"
 ## Change the path to your log file
-LOG_FILE="$HOME/OneDrive - Novo Nordisk/repo/logs/docsify.log"
+LOG_FILE="$HOME/repo/logs/docsify.log"
 DEFAULT_PORT=3000
 DEFAULT_DOCS_DIR="docs"
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
@@ -45,7 +45,7 @@ EOF
 
     echo -e "\033[0m"
     echo -e "\033[33m📚 Documentation Generator & Server\033[0m"
-    echo -e "\033[32mPowered by DataCore Engineering\033[0m"
+    echo -e "\033[32mPowered by YOUR Engineering\033[0m"
     echo "----------------------------------------"
 }
 # Function to check if a command exists

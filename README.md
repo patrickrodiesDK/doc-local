@@ -42,7 +42,7 @@ You can use this repo as you wish, the easiest way will be to add it as submodul
 
 ```bash
 
-git submodule add https://github.com/innersource-nn/dpcr-docsify.git
+git submodule add https://github.com/patrickrodiesDK/doc-local.git
 
 ```
 

@@ -1,0 +1,57 @@
+# Rust build directory - catch all target directories in any subdirectory
+**/target/
+
+# Rust backup files
+**/*.rs.bk
+
+# IDE specific files
+**/.idea/
+**/.vscode/
+**/*.swp
+**/*.swo
+**/.DS_Store
+
+# Debug files
+**/*.pdb
+
+# Generated files
+**/*.rs.orig
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local development files
+**/local/
+**/temp/
+**/tmp/
+
+# Logging files
+**/*.log
+
+# Documentation generated
+**/doc/
+**/docs/
+**/docs/target/
+
+# Backup files
+**/*.bak
+**/*~
+
+# Binary files
+**/*.exe
+**/*.dll
+**/*.so
+**/*.dylib
+
+# If using criterion for benchmarks
+**/criterion/
+
+# If using flamegraph
+**/*.svg
+**/perf.data*
+
+# Rust specific extensions
+**/*.d
+**/*.r
